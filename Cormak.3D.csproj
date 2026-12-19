@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <Authors>Cormak</Authors>
+    <Title>Cormak.3D — AI 3D Model Generation SDK</Title>
+    <Description>Turn product photos or text into GLB models with the Cormak Image to 3D API for C#. Estimate credits, track jobs and refine assets in the free browser-based 3D editor.</Description>
+    <PackageTags>cormak;ai;3d;image-to-3d;glb;text-to-3d</PackageTags>
+    <PackageProjectUrl>https://cormak.app/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ecabpro-sudo/cormak-3d-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**/*.cs;example/**/*.cs" />
+    <None Update="README.md;icon.png;LICENSE" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
