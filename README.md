@@ -4,6 +4,8 @@ Turn product photos or text into GLB models with the Cormak Image to 3D API for 
 
 [Cormak](https://cormak.app/) helps small teams launch a site and test demand with product visuals, scheduled content and AI assistants. Use the [AI Video Generator](https://app.cormak.app/video) for clips and the [AI 3D Model Generator](https://cormak.app/features/ai-3d-generator) for assets you can open in the [Free Online 3D Editor](https://app.cormak.app/3d).
 
+[Choose which identifier to persist before polling](https://cormak-group.gitlab.io/recovery/) in the Cormak API field guide.
+
 ## How do I start with C#?
 
 [Register on Cormak](https://app.cormak.app/?lang=en) via Sign up and verify your email. API access requires Pro, Business or Elite. Create a key in the [API dashboard](https://app.cormak.app/api) and store it as CORMAK_API_KEY on your server. Keep keys and signed URLs out of client apps and logs. If ai_consent_required is true, review [account settings](https://app.cormak.app/settings).
